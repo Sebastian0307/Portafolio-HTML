@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Sebastián Martínez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="encabezado">
+    <img src="Imagenes/WhatsApp Image 2025-09-09 at 4.50.44 PM.jpeg" alt="Sebastián" class="fotoPerfil">
+    <h1>Sebastián Martínez</h1>
+    <p class="subtitulo">Programador Web & Backend Junior</p>
+    <p class="descripcion">
+      Me gusta crear cosas que se vean bien, funcionen bien y tengan sentido.
+      Aprendo, experimento, rompo cosas, las arreglo... y sigo avanzando
+    </p>
+    <a href="#contacto" class="boton">Contáctame</a>
+  </header>
+
+  <nav class="navegacion">
+    <a href="#perfil">Sobre mí</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="perfil" class="seccion perfilFila">
+
+    <aside class="perfilInfo">
+      <img src="Imagenes/WhatsApp Image 2025-09-09 at 4.50.44 PM.jpeg" class="fotoLateral" alt="Foto Sebastián">
+
+      <table class="tablaInfo">
+        <tr>
+          <th>Nombre</th>
+          <td>Sebastián Martínez</td>
+        </tr>
+        <tr>
+          <th>Ubicación</th>
+          <td>Colombia</td>
+        </tr>
+        <tr>
+          <th>Rol</th>
+          <td>Desarrollador Web Junior</td>
+        </tr>
+        <tr>
+          <th>Intereses</th>
+          <td>Frontend • Backend • APIs</td>
+        </tr>
+      </table>
+    </aside>
+
+    <article class="perfilTexto">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy una persona curiosa que disfruta construir interfaces limpias y funcionales.
+        Me impulsa mejorar cada proyecto y aprender algo nuevo en el camino.
+      </p>
+
+      <h3>Objetivo Profesional</h3>
+      <p>
+        Convertirme en desarrollador Full Stack, trabajando y aprendiendo junto a un equipo con buena energía.
+      </p>
+
+      <h3>Mi forma de trabajar</h3>
+      <ul class="listaTrabajo">
+        <li>Planifico antes de escribir código.</li>
+        <li>Prefiero lo simple y funcional.</li>
+        <li>Aprendo haciendo.</li>
+        <li>Trabajo bien en equipo.</li>
+      </ul>
+    </article>
+
+  </section>
+
+  <section id="habilidades" class="seccion">
+    <h2>Habilidades</h2>
+
+    <section class="habilidadesGrid">
+
+      <article class="bloque">
+        <h3>Lenguajes</h3>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+      </article>
+
+      <article class="bloque">
+        <h3>Herramientas</h3>
+        <span>Git</span>
+        <span>VSCode</span>
+        <span>Postman</span>
+        <span>Figma</span>
+      </article>
+
+      <article class="bloque">
+        <h3>Metodología</h3>
+        <span>Estructura clara</span>
+        <span>Buenas prácticas</span>
+        <span>Aprendizaje constante</span>
+        <span>Trabajo en equipo</span>
+      </article>
+
+    </section>
+  </section>
+
+  <section id="servicios" class="seccion">
+    <h2>Servicios</h2>
+
+    <section class="tarjetas">
+      <article class="carta">
+        <h3>Desarrollo Web</h3>
+        <p>Sitios limpios, modernos y funcionales.</p>
+      </article>
+
+      <article class="carta">
+        <h3>Aplicaciones con Python</h3>
+        <p>Lógica backend y automatización.</p>
+      </article>
+
+      <article class="carta">
+        <h3>APIs REST</h3>
+        <p>Servicios backend preparados para integraciones.</p>
+      </article>
+    </section>
+  </section>
+
+  <section id="proyectos" class="seccion">
+    <h2>Proyectos</h2>
+
+    <section class="tarjetas">
+      <article class="carta">
+        <h3>Gestor de Tareas</h3>
+        <p>Organiza y administra tareas de forma sencilla.</p>
+      </article>
+
+      <article class="carta">
+        <h3>API con Flask</h3>
+        <p>Backend con endpoints y documentación simple.</p>
+      </article>
+
+      <article class="carta">
+        <h3>Landing Page</h3>
+        <p>Diseño moderno, limpio y responsivo.</p>
+      </article>
+    </section>
+  </section>
+
+  <section id="contacto" class="seccion contacto">
+
+    <section id="contacto" class="seccion">
+      <h2>Contacto</h2>
+
+      <p class="textoCentro">
+        Si quieres hablar, colaborar o solo preguntar algo, puedes escribirme aquí:
+      </p>
+
+      <form class="formulario" action="mailto:sam700206@gmail.com" method="POST" enctype="text/plain">
+
+        <label>Tu nombre</label>
+        <input type="text" name="name" required>
+
+        <label>Tu correo</label>
+        <input type="email" name="email" required>
+
+        <label>Tu mensaje</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <button type="submit" class="botonEnviar">Enviar mensaje</button>
+      </form>
+
+    </section>
+
+  </section>
+
+  <footer class="pie">
+    <p>2025 Sebastián Martínez</p>
+  </footer>
+
+</body>
+
+</html>
